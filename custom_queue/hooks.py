@@ -142,24 +142,11 @@ app_license = "mit"
 
 # Scheduled Tasks
 # ---------------
-
-# scheduler_events = {
-# 	"all": [
-# 		"custom_queue.tasks.all"
-# 	],
-# 	"daily": [
-# 		"custom_queue.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"custom_queue.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"custom_queue.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"custom_queue.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+	"all": [
+		"custom_queue.custom_queue.tasks.test_custom_worker"
+	]
+}
 
 # Testing
 # -------
